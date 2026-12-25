@@ -1,10 +1,12 @@
 # Free Single-Cut Jigsaw Puzzle SVG Templates
 
-A clean, MIT-licensed starter pack of **6 laser-ready single-cut SVG jigsaw puzzle templates and outer boundary outlines** (12, 24, 48, and 100-piece interlocking grids + circular 9-piece puzzle + closed heart silhouette).
+A clean, MIT-licensed starter pack of **8 laser-ready single-cut SVG jigsaw puzzle templates and outer boundary outlines** (`60 × 60 mm` 2×2 laser kerf calibration test card, 36-piece hexagon, 12, 24, 48, and 100-piece interlocking grids, circular 9-piece puzzle, and closed heart silhouette).
 
 - **Browse & download templates online:** [Free Jigsaw Puzzle SVG Templates](https://jigsawdesigner.com/en/free-puzzle-svg-templates)
-- **Step-by-step laser cutting guide:** [How to Make a Laser-Cut Jigsaw Puzzle SVG](https://jigsawdesigner.com/en/how-to-make-a-laser-cut-jigsaw-puzzle)
-- **Design custom shapes & Bézier slot profiles on Mac, iPad & iPhone:** [JigsawDesigner — Jigsaw Dieline Generator & SVG Editor](https://jigsawdesigner.com/en)
+- **Why single-cut shared paths stop double-burning:** [Single-Cut Jigsaw Puzzle SVG Guide](https://jigsawdesigner.com/en/single-cut-laser-jigsaw-svg-guide)
+- **Wood & acrylic tab-neck & kerf reference tables:** [Wooden & Acrylic Laser Puzzle Tab Kerf Guide](https://jigsawdesigner.com/en/wooden-acrylic-puzzle-tab-kerf-guide)
+- **Piece count & rows × columns sizing chart:** [Puzzle Piece Count & Grid Size Guide](https://jigsawdesigner.com/en/puzzle-piece-count-grid-size-calculator-guide)
+- **Design custom shapes & Bézier slot profiles on Mac, iPad & iPhone:** [JigsawDesigner — Shaped Silhouette Puzzle Maker & SVG Editor](https://jigsawdesigner.com/en/shaped-silhouette-jigsaw-puzzle-maker)
 
 ---
 
@@ -12,8 +14,10 @@ A clean, MIT-licensed starter pack of **6 laser-ready single-cut SVG jigsaw puzz
 
 | File | Grid / Shape | Physical Size (`1 unit = 1 mm`) | SVG Layers / Groups |
 | --- | --- | --- | --- |
+| `2x2-laser-kerf-calibration-test-v1.svg` | 2 × 2 Kerf Test Card (4 pieces) | 60 × 60 mm active area | `#internal-cutlines` (`#1A66CC`) + `#outer-boundary` (`#111827`) |
 | `blank-puzzle-12-piece-v1.svg` | 4 × 3 (12 pieces) | 200 × 150 mm | `#internal-cutlines` (`#1A66CC`) + `#outer-boundary` (`#111827`) |
 | `blank-puzzle-24-piece-v1.svg` | 6 × 4 (24 pieces) | 240 × 160 mm | `#internal-cutlines` (`#1A66CC`) + `#outer-boundary` (`#111827`) |
+| `36-piece-hexagon-single-cut-v1.svg` | Flat-Top Hexagon (36 pieces) | 208 × 180 mm hexagon | `#internal-cutlines` (`#1A66CC`) + `#outer-boundary` (`#111827`) |
 | `blank-puzzle-48-piece-v1.svg` | 8 × 6 (48 pieces) | 320 × 240 mm | `#internal-cutlines` (`#1A66CC`) + `#outer-boundary` (`#111827`) |
 | `blank-puzzle-100-piece-v1.svg` | 10 × 10 (100 pieces) | 300 × 300 mm | `#internal-cutlines` (`#1A66CC`) + `#outer-boundary` (`#111827`) |
 | `circle-puzzle-outline-v1.svg` | Circular (9 pieces) | 192 mm diameter | `#internal-cutlines` (`#1A66CC`) + `#outer-boundary` (`#111827`) |
@@ -37,7 +41,7 @@ Need custom animal/heart/logo outlines, reusable open-path Bézier slot profiles
 
 ## Automated Verification
 
-Verify all 6 SVG files locally with zero dependencies:
+Verify all 8 SVG files locally with zero dependencies:
 
 ```bash
 node scripts/verify_svgs.mjs

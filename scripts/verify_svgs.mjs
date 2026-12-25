@@ -11,6 +11,8 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const tplDir = path.resolve(__dirname, "../templates");
 
 const EXPECTATIONS = {
+  "2x2-laser-kerf-calibration-test-v1.svg": { minPaths: 2, requireInternal: true },
+  "36-piece-hexagon-single-cut-v1.svg": { minPaths: 10, requireInternal: true },
   "blank-puzzle-12-piece-v1.svg": { minPaths: 5, requireInternal: true },
   "blank-puzzle-24-piece-v1.svg": { minPaths: 8, requireInternal: true },
   "blank-puzzle-48-piece-v1.svg": { minPaths: 12, requireInternal: true },
